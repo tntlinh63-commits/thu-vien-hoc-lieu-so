@@ -1,0 +1,6 @@
+# Mỗi tài liệu một dòng. Đưa tài liệu mới nhất lên đầu. Dòng bắt đầu bằng dấu # chỉ là ghi chú.
+# Mã riêng | Lớp | Môn | Bộ sách | Tuần | Loại | Tên bài | PDF | Word | Video | Google Drive
+# bai01 | 1 | Toán | Kết nối tri thức | 1 | Kế hoạch bài dạy | Các số đến 10 | bai01.pdf | bai01.docx | |
+# bai02 | 2 | Tiếng Việt | Cánh Diều | 3 | Bài tập | Đọc hiểu | | | bai02.mp4 |
+# Tải tài liệu công khai vào cùng thư mục với index.html. Chỉ dùng tên tệp không dấu, không chứa dấu cách.
+# Điền ít nhất một tên tệp hoặc liên kết Drive. Xóa dấu # ở đầu dòng tài liệu để hiển thị.
